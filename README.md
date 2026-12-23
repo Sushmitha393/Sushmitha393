@@ -1,342 +1,158 @@
-\<div align="center">
+<div align="center">
+  <img src="banner.png" width="100%" alt="Sushmitha A. - Java Developer">
+</div>
 
-\<img src="banner.png" width="100%" alt="Sushmitha A. - Java Developer">
+<br>
 
-\<br/>
+<div align="center">
 
-# Hi there, I'm Sushmitha A. 👋
+# Hi, I'm Sushmitha A. 👋
 
 ### Java Developer | Java Full Stack Developer
 
-**Building applications. Solving problems. Growing as a developer.**
+I enjoy building backend applications and full-stack projects using Java, Spring Boot, React, and MySQL.
 
-Bengaluru, India
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/sushmitha-aml/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/Sushmitha393)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode)](https://leetcode.com/u/sushmitha-a/)
 
-\<a href="[https://github.com/Sushmitha393](https://github.com/Sushmitha393)">
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-Sushmitha393-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Sushmitha393-181717?style=for-the-badge\&logo=github)" />
-\</a>
-\<a href="[https://www.linkedin.com/in/sushmitha-aml/](https://www.linkedin.com/in/sushmitha-aml/)">
-&#x20; \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />
-\</a>
-\<a href="[https://leetcode.com/u/sushmitha-a/](https://leetcode.com/u/sushmitha-a/)">
-&#x20; \<img src="[https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" />
-\</a>
-
-\</div>
+</div>
 
 ---
 
 ## 👩‍💻 About Me
 
-I'm a Computer Science and Engineering graduate specializing in Artificial Intelligence and Machine Learning, with a strong interest in Java Full Stack Development.
-
-- 🎓 B.E. in Computer Science & Engineering (AI & ML).
-- ☕ Interested in Java backend and full-stack application development.
-- 💻 Experience building web applications using Java and Spring Boot.
-- 🧩 Actively practising Data Structures and Algorithms using Java.
-- 🚀 Interested in developing scalable, efficient and user-focused applications.
-- 📚 Always exploring new technologies and improving my development skills.
+- 🎓 B.E. in Computer Science and Engineering (Artificial Intelligence & Machine Learning).
+- ☕ Interested in Java development and backend engineering.
+- 🌱 Currently strengthening my skills in Java, Spring Boot, REST APIs, and React.
+- 💡 Enjoy solving problems and building practical applications.
+- 📍 Bengaluru, India.
 
 ---
 
 ## 🛠️ Technical Skills
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
-
-### Programming Languages
-
-- Java
-- JavaScript
-- Python
-- SQL
-
-### Backend Development
-
-- Core Java
-- Java 8
-- JDBC
-- Servlets & JSP
-- Spring Core
-- Spring Boot
-- Spring Data JPA
-- Hibernate
-- REST API Development
-- Microservices
-
-\</td>
-\<td width="50%" valign="top">
-
-### Frontend Development
-
-- HTML5
-- CSS3
-- JavaScript
-- React.js
-
-### Database
-
-- MySQL
-- MongoDB
-
-### Developer Tools
-
-- Git & GitHub
-- Maven
-- Eclipse
-- Spring Tool Suite
-- Visual Studio Code
-
-\</td>
-\</tr>
-\</table>
-
-### Core Concepts
-
-- Object-Oriented Programming (OOP)
-- Data Structures & Algorithms
-- Collections Framework
-- Exception Handling
-- Database Management Systems
-- Problem Solving
+| Category | Skills |
+|---|---|
+| Programming Languages | Java, JavaScript, Python, SQL |
+| Java & Backend | Core Java, Java 8, JDBC, Servlets, JSP, Spring Core, Spring Boot, Spring Data JPA, Hibernate |
+| Frontend | HTML5, CSS3, JavaScript, React.js |
+| Databases | MySQL, MongoDB |
+| APIs & Architecture | REST APIs, Microservices, OpenFeign |
+| Tools | Git, GitHub, Maven, Eclipse, Spring Tool Suite (STS), VS Code |
+| Core Concepts | OOP, Data Structures and Algorithms, Exception Handling, DBMS |
 
 ---
 
 ## 🚀 Featured Projects
 
-### 1. CHROMA – Beauty & Self-Care E-Commerce Website
+### 1. Subscription Billing System
 
-**Tech Stack:** Java | J2EE | Servlets | JSP | JDBC | MySQL | HTML5 | CSS3 | JavaScript
+**Tech Stack:** Java, Spring Boot, Hibernate, MySQL, Twilio API
 
-A web-based e-commerce application designed to provide a seamless online shopping experience for beauty and self-care products.
+A web-based application for managing subscriptions and billing. The project includes OTP-based authentication, subscription management, coupon discounts, and payment-related functionality.
 
-**Key Features**
+[View Repository](https://github.com/Sushmitha393/subscription-billing-system)
 
-- User registration and login with session-based authentication.
-- Product browsing and category-based product display.
-- Shopping cart and wishlist management.
-- Checkout and order management.
-- Admin dashboard for managing products, categories, customers and orders.
-- Order status management.
+### 2. CHROMA – Beauty & Self-Care E-Commerce
 
-**Technical Highlights**
+**Tech Stack:** Java, J2EE, Servlets, JSP, JDBC, MySQL, HTML, CSS, JavaScript
 
-- Implemented backend functionality using Java Servlets.
-- Used JDBC for database connectivity and CRUD operations.
-- Designed relational database interactions using MySQL.
-- Integrated frontend pages with backend servlet functionality.
+An e-commerce application for beauty and self-care products. It supports product browsing, user authentication, cart management, checkout, and order-related functionality.
 
-🔗 Repository: [CHROMA](https://github.com/Sushmitha393/chroma-beauty-ecommerce)
+[View Repository](https://github.com/Sushmitha393/chroma-beauty-ecommerce)
 
----
+### 3. E-Commerce REST API
 
-### 2. Subscription & Billing Management System
+**Tech Stack:** Java, Spring Boot, Microservices, MySQL, OpenFeign, Swagger
 
-**Tech Stack:** Java | Spring Boot | Hibernate | MySQL | HTML | CSS | Twilio API
+A microservices-based e-commerce backend with separate services for users, products, orders, and brands. OpenFeign is used for communication between services.
 
-A web-based application designed to manage subscription plans, billing operations and administrative activities.
+[View Repository](https://github.com/Sushmitha393/E-Commerce-RESTAPI)
 
-**Key Features**
+### 4. Yoga Pose Detection
 
-- User authentication and OTP verification.
-- Subscription plan management.
-- Coupon management and discount functionality.
-- Payment tracking.
-- Invoice generation.
-- Billing history.
-- Admin dashboard for managing users, plans, coupons and payments.
-- Revenue analytics.
+**Tech Stack:** Python, OpenCV, Flask, Machine Learning, MongoDB
 
-**Technical Highlights**
+A computer-vision project focused on detecting and analysing yoga poses using image-processing and machine-learning techniques.
 
-- Developed backend functionality using Java and Spring Boot.
-- Used Hibernate for ORM and database interaction.
-- Integrated MySQL for persistent data storage.
-- Worked with Twilio API for OTP verification.
+[View Repository](https://github.com/Sushmitha393/yoga_pose)
 
-🔗 Repository: [Subscription & Billing Management System](https://github.com/Sushmitha393/subscription-billing-system)
+### 5. React Multi-Page Project
 
----
+**Tech Stack:** React.js, JavaScript, Axios, React Router
 
-### 3. Yoga Pose Detection
+A multi-page React application featuring a personal introduction page, live clock, QR code generator, product listing using an API, and cart functionality. It uses React Hooks, Context API, Axios, and React Router.
 
-**Tech Stack:** Python | OpenCV | Flask | Machine Learning | Deep Learning | MongoDB
+[View Repository](https://github.com/Sushmitha393/react-multipage-project)
 
-A Python-based computer vision project exploring pose detection to identify and analyze yoga postures.
+### 6. React Journey
 
-**Key Highlights**
+**Tech Stack:** React.js, JavaScript, HTML, CSS
 
-- Explores computer vision techniques for yoga pose detection.
-- Uses OpenCV for image processing.
-- Uses Flask for application development.
-- Includes MongoDB for data storage.
+A learning repository containing React practice and examples covering fundamentals, components, hooks, routing, and API integration.
 
-🔗 Repository: [Yoga Pose Detection](https://github.com/Sushmitha393/yoga_pose)
-
----
-
-### 4. E-Commerce REST API – Microservices
-
-**Tech Stack:** Java | Spring Boot | Microservices | MySQL | OpenFeign | Swagger
-
-A Spring Boot-based e-commerce REST API developed using Microservices Architecture.
-
-**Key Features**
-
-- Separate User, Product, Order and Brand services.
-- Inter-service communication using OpenFeign.
-- REST API development.
-- API documentation using Swagger.
-- MySQL database integration.
-
-**Technical Highlights**
-
-- Developed backend services using Spring Boot.
-- Implemented communication between microservices using OpenFeign.
-- Used MySQL for data persistence.
-- Used Swagger for API documentation.
-
-🔗 Repository: [E-Commerce REST API](https://github.com/Sushmitha393/E-Commerce-RESTAPI)
-
----
-
-### 5. React Multipage Application
-
-**Tech Stack:** React.js | JavaScript | HTML5 | CSS3 | Axios | React Router | Context API
-
-A multi-page React application featuring interactive components and API-based functionality.
-
-**Key Features**
-
-- Personal introduction page.
-- Live digital clock.
-- QR code generator.
-- API-based product listing.
-- Shopping cart functionality.
-
-**Technical Highlights**
-
-- Practised React Hooks and Context API.
-- Used Axios for API integration.
-- Implemented component-based development.
-- Worked with props, events and React Router.
-
-🔗 Repository: [React Multipage Project](https://github.com/Sushmitha393/react-multipage-project)
-
----
-
-### 6. React Learning Journey
-
-**Tech Stack:** React.js | JavaScript | HTML5 | CSS3
-
-A hands-on learning repository documenting React.js concepts and practical exercises.
-
-**Topics Covered**
-
-- React fundamentals.
-- Component-based development.
-- Props and events.
-- React Hooks.
-- Routing.
-- API integration.
-
-🔗 Repository: [React Journey](https://github.com/Sushmitha393/react-journey)
-
----
+[View Repository](https://github.com/Sushmitha393/react-journey)
 
 ### 7. Core Java – TNS Training
 
-**Tech Stack:** Java | Object-Oriented Programming | Core Java
+**Tech Stack:** Java
 
-A collection of Core Java concepts, hands-on programs and practice exercises completed during TNS training.
+A collection of Core Java training exercises and programs covering Java fundamentals, object-oriented programming, and problem-solving practice.
 
-**Topics Covered**
-
-- Java fundamentals.
-- Object-Oriented Programming.
-- Core Java concepts.
-- Hands-on programming exercises.
-- Problem-solving practice.
-
-🔗 Repository: [Core Java TNS Training](https://github.com/Sushmitha393/core_java_TNS_Training)
+[View Repository](https://github.com/Sushmitha393/core_java_TNS_Training)
 
 ---
 
-## 🧠 Data Structures & Algorithms
+## 🧠 DSA Practice
 
-Consistently practising problem-solving through LeetCode using Java.
+I regularly practise coding problems to improve my problem-solving and programming skills.
 
-**Currently Practising**
-
-- Arrays & Strings
-- HashMap & HashSet
+- Arrays and Strings
+- HashMap and HashSet
 - Two Pointers
 - Sliding Window
-- Stack
-- Queue
-- LinkedList
-- Trees
-- Graphs
+- Stack and Queue
+- Linked Lists
 
-My focus is on understanding problem-solving patterns, improving logical thinking and learning optimized solutions.
-
-\<a href="[https://leetcode.com/u/sushmitha-a/](https://leetcode.com/u/sushmitha-a/)">   \<img src="[https://img.shields.io/badge/LeetCode-Visit%20My%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-Visit%20My%20Profile-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" /> \</a>
+[View my LeetCode Profile](https://leetcode.com/u/sushmitha-a/)
 
 ---
 
 ## 🎓 Education
 
-**Bachelor of Engineering – Computer Science & Engineering (AI & ML)**
+**B.E. – Computer Science and Engineering (Artificial Intelligence & Machine Learning)**
 
 Sai Vidya Institute of Technology, Bengaluru
 
-2022 – 2026
-
-**CGPA: 9.2 / 10**
+2022 – 2026 | CGPA: 9.2
 
 ---
 
 ## 💼 Internship Experience
 
-**Java Full Stack Intern – Dhee Coding Lab**
-May 2026 – Present
-
-**Java Programming Intern – Anudip Foundation**
-January 2026 – April 2026
+I have worked on academic and practical development projects, applying programming concepts and building applications using Java, Spring Boot, web technologies, and databases.
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<div align="center">
-
-\<img src="[https://github-readme-stats.vercel.app/api?username=Sushmitha393&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Sushmitha393\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" />
-
-\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Sushmitha393&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Sushmitha393\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" />
-
-\</div>
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Sushmitha393&show_icons=true&theme=default" alt="GitHub Stats">
+  <br>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sushmitha393&layout=compact&theme=default" alt="Top Languages">
+</div>
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm always interested in connecting with developers, learning from others and exploring software development opportunities.
+- **LinkedIn:** [Sushmitha A.](https://www.linkedin.com/in/sushmitha-aml/)
+- **GitHub:** [Sushmitha393](https://github.com/Sushmitha393)
+- **LeetCode:** [sushmitha-a](https://leetcode.com/u/sushmitha-a/)
 
-\<div align="center">
+---
 
-\<a href="[https://www.linkedin.com/in/sushmitha-aml/](https://www.linkedin.com/in/sushmitha-aml/)">   \<img src="[https://img.shields.io/badge/LinkedIn-Sushmitha%20A.-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Sushmitha%20A.-blue?style=for-the-badge\&logo=linkedin)" /> \</a>
-
-\<a href="[https://leetcode.com/u/sushmitha-a/](https://leetcode.com/u/sushmitha-a/)">   \<img src="[https://img.shields.io/badge/LeetCode-sushmitha--a-orange?style=for-the-badge&logo=leetcode](https://img.shields.io/badge/LeetCode-sushmitha--a-orange?style=for-the-badge\&logo=leetcode)" /> \</a>
-
-\<a href="[https://github.com/Sushmitha393](https://github.com/Sushmitha393)">
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-Sushmitha393-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Sushmitha393-black?style=for-the-badge\&logo=github)" />
-\</a>
-
-\<br/>\<br/>
-
-### ⭐ Thanks for visiting my profile!
-
-*Keep learning. Keep building. Keep growing.*
-
-\</div>
+<div align="center">
+  <i>Thanks for visiting my profile! 😊</i>
+</div>
