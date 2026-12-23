@@ -12,7 +12,15 @@
 
 Bengaluru, India
 
-\<a href="[https://github.com/Sushmitha393](https://github.com/Sushmitha393)">   \<img src="[https://img.shields.io/badge/GitHub-Sushmitha393-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Sushmitha393-181717?style=for-the-badge\&logo=github)" /> \</a> \<a href="[https://www.linkedin.com/in/sushmitha-aml/](https://www.linkedin.com/in/sushmitha-aml/)">   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" /> \</a> \<a href="[https://leetcode.com/u/sushmitha-a/](https://leetcode.com/u/sushmitha-a/)">   \<img src="[https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" /> \</a>
+\<a href="[https://github.com/Sushmitha393](https://github.com/Sushmitha393)">
+&#x20; \<img src="[https://img.shields.io/badge/GitHub-Sushmitha393-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Sushmitha393-181717?style=for-the-badge\&logo=github)" />
+\</a>
+\<a href="[https://www.linkedin.com/in/sushmitha-aml/](https://www.linkedin.com/in/sushmitha-aml/)">
+&#x20; \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />
+\</a>
+\<a href="[https://leetcode.com/u/sushmitha-a/](https://leetcode.com/u/sushmitha-a/)">
+&#x20; \<img src="[https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" />
+\</a>
 
 \</div>
 
@@ -273,9 +281,7 @@ Consistently practising problem-solving through LeetCode using Java.
 
 My focus is on understanding problem-solving patterns, improving logical thinking and learning optimized solutions.
 
-\<a href="[https://leetcode.com/u/sushmitha-a/](https://leetcode.com/u/sushmitha-a/)">
-&#x20; \<img src="[https://img.shields.io/badge/LeetCode-Visit%20My%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-Visit%20My%20Profile-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" />
-\</a>
+\<a href="[https://leetcode.com/u/sushmitha-a/](https://leetcode.com/u/sushmitha-a/)">   \<img src="[https://img.shields.io/badge/LeetCode-Visit%20My%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-Visit%20My%20Profile-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" /> \</a>
 
 ---
 
@@ -319,13 +325,9 @@ I'm always interested in connecting with developers, learning from others and ex
 
 \<div align="center">
 
-\<a href="[https://www.linkedin.com/in/sushmitha-aml/](https://www.linkedin.com/in/sushmitha-aml/)">
-&#x20; \<img src="[https://img.shields.io/badge/LinkedIn-Sushmitha%20A.-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Sushmitha%20A.-blue?style=for-the-badge\&logo=linkedin)" />
-\</a>
+\<a href="[https://www.linkedin.com/in/sushmitha-aml/](https://www.linkedin.com/in/sushmitha-aml/)">   \<img src="[https://img.shields.io/badge/LinkedIn-Sushmitha%20A.-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Sushmitha%20A.-blue?style=for-the-badge\&logo=linkedin)" /> \</a>
 
-\<a href="[https://leetcode.com/u/sushmitha-a/](https://leetcode.com/u/sushmitha-a/)">
-&#x20; \<img src="[https://img.shields.io/badge/LeetCode-sushmitha--a-orange?style=for-the-badge&logo=leetcode](https://img.shields.io/badge/LeetCode-sushmitha--a-orange?style=for-the-badge\&logo=leetcode)" />
-\</a>
+\<a href="[https://leetcode.com/u/sushmitha-a/](https://leetcode.com/u/sushmitha-a/)">   \<img src="[https://img.shields.io/badge/LeetCode-sushmitha--a-orange?style=for-the-badge&logo=leetcode](https://img.shields.io/badge/LeetCode-sushmitha--a-orange?style=for-the-badge\&logo=leetcode)" /> \</a>
 
 \<a href="[https://github.com/Sushmitha393](https://github.com/Sushmitha393)">
 &#x20; \<img src="[https://img.shields.io/badge/GitHub-Sushmitha393-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Sushmitha393-black?style=for-the-badge\&logo=github)" />
